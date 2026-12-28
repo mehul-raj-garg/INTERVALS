@@ -1,6 +1,14 @@
 # Data
 
-Place local datasets and intermediate artifacts in this directory.
+Place local raw datasets and intermediate artifacts in this directory.
 
-Data files inside `data/` are excluded from version control by `.gitignore` (only this `README.md` is tracked).
-Document dataset sources, schemas, download instructions, and preprocessing notes here as the project evolves.
+## Policy
+
+- **Raw datasets are not committed to Git.** All files inside `data/` are excluded by `.gitignore` except this `README.md`.
+- **Every dataset's source and licence must be documented** in the registry below before use in any experiment.
+
+## Dataset Registry
+
+| Dataset | Source (URL / Provider) | Licence | Version / Checksum | Access & Storage Notes |
+| --- | --- | --- | --- | --- |
+| _TBD_ | _TBD_ | _TBD_ | _TBD_ | _Local path under `data/`_ |

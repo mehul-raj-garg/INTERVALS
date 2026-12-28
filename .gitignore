@@ -25,13 +25,28 @@ htmlcov/
 # Jupyter Notebooks
 .ipynb_checkpoints/
 
-# Data (keep README.md tracked)
+# Raw datasets (keep README.md tracked)
 data/*
 !data/README.md
 
-# Local experiment outputs
-experiments/*
-!experiments/.gitkeep
+# Large/raw experiment artifacts (keep configs and recorded results tracked)
+experiments/**/raw/
+experiments/**/artifacts/
+experiments/**/checkpoints/
+experiments/**/*.bin
+experiments/**/*.ckpt
+experiments/**/*.h5
+experiments/**/*.hdf5
+experiments/**/*.npy
+experiments/**/*.npz
+experiments/**/*.parquet
+experiments/**/*.pt
+experiments/**/*.pth
+experiments/**/*.pkl
+experiments/**/*.pickle
+experiments/**/*.tar
+experiments/**/*.tar.gz
+experiments/**/*.zip
 
 # Environment variables & secrets
 .env
