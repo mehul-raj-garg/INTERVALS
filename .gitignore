@@ -59,6 +59,9 @@ experiments/**/*.zip
 *.swp
 *.swo
 
+# Generated plots & local results
+results/
+
 # OS files
 .DS_Store
 Thumbs.db
